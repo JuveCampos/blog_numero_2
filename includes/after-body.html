@@ -5,19 +5,23 @@
   <div class="footer-inner">
     <div class="footer-content">
       <div class="footer-brand">
-        <h3>Jorge Juvenal Campos Ferreira</h3>
-        <p>
-          Científico de datos especializado en datos públicos y privados
-          para la solución de problemas. Periodismo de datos y docencia.
-        </p>
+        <!-- El src lo pone el JS: un avatar al azar en cada visita -->
+        <img id="footer-avatar" class="footer-avatar" alt="" aria-hidden="true" width="96" height="96" hidden>
+        <div class="footer-brand-text">
+          <h3>Jorge Juvenal Campos Ferreira</h3>
+          <p>
+            Científico de datos especializado en datos públicos y privados
+            para la solución de problemas. Periodismo de datos y docencia.
+          </p>
+        </div>
       </div>
       <div class="footer-links">
         <h4>Navegación</h4>
         <ul>
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="posts.html">Blog</a></li>
-          <li><a href="index.html#socios">Colaboradores</a></li>
-          <li><a href="index.html#proyectos">Proyectos</a></li>
+          <li><a href="/index.html">Inicio</a></li>
+          <li><a href="/posts.html">Blog</a></li>
+          <li><a href="/index.html#socios">Colaboradores</a></li>
+          <li><a href="/index.html#proyectos">Proyectos</a></li>
         </ul>
       </div>
       <div class="footer-links">
@@ -100,6 +104,18 @@
     document.body.classList.add('quarto-listing-page');
   }
 
+  /* Quarto omite la paginación cuando el listado cabe en una página
+     (portada: 6 artículos), pero list.js la busca igual y lanza un error
+     en consola. Se agrega una lista vacía y oculta antes de que arranque. */
+  document.querySelectorAll('.quarto-listing').forEach(function(listing) {
+    if (!listing.querySelector('.pagination')) {
+      var ul = document.createElement('ul');
+      ul.className = 'pagination';
+      ul.hidden = true;
+      listing.appendChild(ul);
+    }
+  });
+
   /* Listen for system theme changes */
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(e) {
     if (!localStorage.getItem(THEME_KEY)) {
@@ -147,6 +163,25 @@
     /* Set initial icon */
     var currentTheme = document.documentElement.getAttribute('data-theme') || getSystemTheme();
     applyTheme(currentTheme);
+
+    /* Avatar del footer: uno al azar de images/avatares/ en cada carga.
+       Para agregar otro, subir el .webp a esa carpeta y sumarlo a la lista. */
+    var avatars = [
+      'advirtiendo_error', 'ahorro_cochinito', 'comparando_alternativas',
+      'compras_con_perro_bolsas', 'compras_confundido_precios',
+      'emocionado_estrellas_sueter', 'explicando_grafica', 'grabando_video',
+      'guino_pulgar_sueter', 'mercado_con_perro_carrito',
+      'obrero_martillo_roca', 'perro_asistente', 'precios_subiendo',
+      'presentador_vara_cuadrado', 'presentador_vara_horizontal',
+      'presupuesto_calculadora', 'pulgar_serio_sueter',
+      'sonrisa_nerviosa_sueter', 'verificando_datos'
+    ];
+    var avatarEl = document.getElementById('footer-avatar');
+    if (avatarEl) {
+      var pick = avatars[Math.floor(Math.random() * avatars.length)];
+      avatarEl.src = '/images/avatares/' + pick + '.webp';
+      avatarEl.hidden = false;
+    }
 
     /* Año del footer siempre actualizado */
     var yearEl = document.getElementById('footer-year');
@@ -201,6 +236,19 @@
     }
 
     /* -- Hero Carousel -- */
+    /* Orden aleatorio en cada visita: la primera foto se queda fija (es la
+       que se precarga y pinta de inmediato) y el resto se baraja. */
+    var carouselBox = document.querySelector('.carousel-container');
+    if (carouselBox) {
+      var rest = Array.prototype.slice.call(
+        carouselBox.querySelectorAll('.carousel-slide:not(.active)'));
+      for (var k = rest.length - 1; k > 0; k--) {
+        var j = Math.floor(Math.random() * (k + 1));
+        var tmp = rest[k]; rest[k] = rest[j]; rest[j] = tmp;
+      }
+      rest.forEach(function(slide) { carouselBox.appendChild(slide); });
+    }
+
     var slides = document.querySelectorAll('.carousel-slide');
     var dotsContainer = document.querySelector('.carousel-dots');
     if (slides.length > 1 && dotsContainer) {
@@ -208,20 +256,26 @@
       var carouselInterval;
 
       /* Carga diferida: las slides 2..n traen data-bg en vez de
-         background-image inline para no competir con el primer pintado. */
-      function loadDeferredBackgrounds() {
-        slides.forEach(function(slide) {
-          var bg = slide.getAttribute('data-bg');
-          if (bg) {
-            slide.style.backgroundImage = "url('" + bg + "')";
-            slide.removeAttribute('data-bg');
-          }
-        });
+         background-image inline. Cada foto se descarga hasta que le
+         toca (o un turno antes), para no bajar todo el carrusel de golpe. */
+      function ensureBackground(i) {
+        var slide = slides[i];
+        var bg = slide && slide.getAttribute('data-bg');
+        if (bg) {
+          slide.style.backgroundImage = "url('" + bg + "')";
+          slide.removeAttribute('data-bg');
+        }
       }
+      function preloadNext() { ensureBackground(1 % slides.length); }
       if (document.readyState === 'complete') {
-        loadDeferredBackgrounds();
+        preloadNext();
       } else {
-        window.addEventListener('load', loadDeferredBackgrounds);
+        window.addEventListener('load', preloadNext);
+      }
+
+      /* Con muchas fotos, puntos más chicos para que quepan en móvil */
+      if (slides.length > 12) {
+        dotsContainer.classList.add('carousel-dots-many');
       }
 
       /* Create dots */
@@ -242,6 +296,8 @@
         slides[currentSlide].classList.remove('active');
         dots[currentSlide].classList.remove('active');
         currentSlide = n;
+        ensureBackground(n);
+        ensureBackground((n + 1) % slides.length);
         slides[currentSlide].classList.add('active');
         dots[currentSlide].classList.add('active');
       }

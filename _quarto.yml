@@ -13,6 +13,18 @@ project:
 website:
   title: "Jorge Juvenal Campos Ferreira"
   description: "Ciencia de datos · Periodismo de datos · Docencia"
+  # site-url habilita sitemap.xml, el canal RSS y las URLs absolutas
+  # de las vistas previas en redes
+  site-url: https://juvenalcampos.com
+  favicon: images/favicon.png
+  # Imagen por defecto al compartir (los posts con `image:` usan la suya)
+  image: images/social-card.jpg
+  open-graph:
+    locale: es_MX
+    site-name: "Jorge Juvenal Campos Ferreira"
+  twitter-card:
+    creator: "@JuvenalCamposF"
+    card-style: summary_large_image
 
   navbar:
     pinned: true

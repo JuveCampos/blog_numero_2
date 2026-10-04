@@ -1,5 +1,7 @@
 ---
 pagetitle: "Jorge Juvenal Campos Ferreira — Ciencia de Datos"
+description: "Ciencia de datos aplicada, periodismo de datos y docencia. Tutoriales de R, mapas y análisis con datos públicos de México."
+image: images/social-card.jpg
 listing:
   - id: articulos-recientes
     contents: posts
@@ -33,10 +35,39 @@ format:
     <div class="carousel-slide" data-bg="images/carousel/IMG_6747.jpg"></div>
     <div class="carousel-slide" data-bg="images/carousel/IMG_5463.jpg"></div>
     <div class="carousel-slide" data-bg="images/carousel/IMG_5412.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_0076.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_0757.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_0937.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_1832.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_1893.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_1936.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_2811.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_3245.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_3279.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_3473.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_3805.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_3836.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_3905.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_3942.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_4083.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_4144.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_4310.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_4396.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_4785.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_5006.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_5434.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_5528.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_5544.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_6916.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_7538.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_9841.jpg"></div>
+    <div class="carousel-slide" data-bg="images/carousel/IMG_bosque.jpg"></div>
   </div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <h1 class="hero-name">Jorge Juvenal<br>Campos Ferreira</h1>
+    <!-- No usar <h1>: Quarto lo saca del hero y lo mueve al bloque de
+         título (que está oculto), y el nombre desaparece. -->
+    <p class="hero-name" role="heading" aria-level="1">Jorge Juvenal<br>Campos Ferreira</p>
     <p class="hero-tagline">Ciencia de datos · Periodismo de datos · Docencia</p>
     <a href="#socios" class="scroll-indicator" aria-label="Desplazar hacia abajo">
       <span>Conoce mi trabajo</span>
@@ -57,11 +88,17 @@ format:
   <div class="section-container">
     <h2 class="section-title">Sobre mí</h2>
     <p class="section-subtitle">Ciencia de datos aplicada, periodismo y docencia</p>
-    <p style="max-width: 720px; margin: 0 auto 32px; text-align: center; line-height: 1.7; font-size: 1.05rem;">
-      Ingeniero en Irrigación por <em>Chapingo</em> y Maestro en Economía por <em>El Colegio de México</em>.
-      Trabajo entre la ciencia de datos aplicada, el periodismo de datos y la docencia
-      universitaria — usando datos públicos para entender (y ayudar a explicar) lo que pasa en México.
-    </p>
+    <div class="sobre-mi-intro">
+      <div class="alma-mater-logos">
+        <img src="images/about/irrigacion_chapingo.jpg" alt="Escudo de Ingeniería en Irrigación, Universidad Autónoma Chapingo" width="447" height="447" loading="lazy" decoding="async">
+        <img src="images/about/colmex.svg" alt="Logo de El Colegio de México" width="960" height="960" loading="lazy" decoding="async">
+      </div>
+      <p>
+        Ingeniero en Irrigación por <em>Chapingo</em> y Maestro en Economía por <em>El Colegio de México</em>.
+        Trabajo entre la ciencia de datos aplicada, el periodismo de datos y la docencia
+        universitaria — usando datos públicos para entender (y ayudar a explicar) lo que pasa en México.
+      </p>
+    </div>
     <div class="blog-cta-wrapper">
       <a href="about.html" class="btn-primary-outline">Conocer más sobre mí →</a>
     </div>
@@ -76,6 +113,12 @@ format:
     <h2 class="section-title">Socios y colaboradores</h2>
     <p class="section-subtitle">Organizaciones con las que colaboro</p>
     <div class="partners-grid">
+
+      <a href="https://www.clubtokimeki.com" class="partner-card glass-card"
+         target="_blank" rel="noopener noreferrer">
+        <img class="partner-logo tokimeki-logo" src="images/socios/club_tokimeki.webp" alt="Logo Club Tokimeki" width="200" height="50" loading="lazy" decoding="async">
+        <span class="partner-name">Club Tokimeki</span>
+      </a>
 
       <a href="https://claveigualdad.org" class="partner-card glass-card"
          target="_blank" rel="noopener noreferrer">
@@ -179,6 +222,22 @@ format:
           <h3 class="project-title">Índice de ciudades sostenibles 2024</h3>
           <p class="project-desc">
             El Índice de Ciudades Sostenibles y el Índice de Estados Sostenibles miden el avance de las ciudades y las entidades federativas de México hacia el cumplimiento de los Objetivos de Desarrollo Sostenible.
+          </p>
+          <span class="project-link">Ver proyecto →</span>
+        </div>
+      </a>
+
+      <!-- Proyecto 5: Perfil de GitHub -->
+      <a href="https://github.com/JuveCampos" class="project-card glass-card" target="_blank" rel="noopener noreferrer">
+        <img class="project-img" src="images/proyectos/github_juvecampos.jpg" alt="Perfil de GitHub de Juvenal Campos" width="1200" height="581" loading="lazy" decoding="async" style="object-position: left top;">
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">Código abierto</span>
+            <span class="tag">R</span>
+          </div>
+          <h3 class="project-title">Repositorios en GitHub</h3>
+          <p class="project-desc">
+            Código de mis mapas, visualizaciones y tutoriales.
           </p>
           <span class="project-link">Ver proyecto →</span>
         </div>

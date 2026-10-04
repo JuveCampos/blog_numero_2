@@ -1,0 +1,18 @@
+---
+title: "Página no encontrada"
+toc: false
+---
+
+```{=html}
+<div style="text-align: center; padding: 48px 24px 80px; max-width: 600px; margin: 0 auto;">
+  <img src="/images/avatares/compras_confundido_precios.webp" alt="" width="240"
+       style="width: 240px; max-width: 70%; height: auto; margin-bottom: 24px;">
+  <h2 style="font-size: 2rem; margin-bottom: 16px; border: none;">Aquí no hay nada</h2>
+  <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 40px;">
+    La página que buscas no existe o cambió de dirección.
+    Puedes volver al inicio o buscar el artículo en el blog.
+  </p>
+  <a href="/" class="btn-primary-outline" style="margin: 0 6px 12px;">Volver al inicio</a>
+  <a href="/posts.html" class="btn-primary-outline" style="margin: 0 6px 12px;">Ir al blog</a>
+</div>
+```

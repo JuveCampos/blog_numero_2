@@ -1,6 +1,7 @@
 ---
 title: "Blog"
 subtitle: "Tutoriales, análisis y reflexiones sobre ciencia de datos"
+image: images/social-card.jpg
 listing:
   contents: posts
   sort: "date desc"
@@ -11,6 +12,10 @@ listing:
   sort-ui: true
   filter-ui: true
   fields: [image, date, title, description, categories]
+  feed:
+    title: "Blog de Jorge Juvenal Campos Ferreira"
+    description: "Tutoriales, análisis y reflexiones sobre ciencia de datos"
+    language: es
 page-layout: full
 toc: false
 ---
