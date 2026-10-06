@@ -2,8 +2,10 @@
 title: "Solución al problema de GDAL para instalar la librería `sf` en mac"
 author: "Juvenal Campos"  
 date: "2021-08-06"
-categories: []
+categories: [Tutoriales, Mapas, R]
 tags: [mac, mapas, rgdal, Rspatial]
+description: "Cómo resolver el error de instalación del paquete sf en macOS cuando falta GDAL, con ayuda de Homebrew."
+image: "images/image4.png"
 ---
 
 <style>

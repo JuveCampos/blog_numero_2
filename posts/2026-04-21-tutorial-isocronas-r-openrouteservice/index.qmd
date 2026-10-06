@@ -3,11 +3,8 @@ title: "Tutorial: isócronas con R y OpenRouteService"
 subtitle: "RI3002B.501 — Análisis y estrategias de política exterior"
 author: "Jorge Juvenal Campos Ferreira"
 date: "2026-04-21"
-categories:
-  - Docencia
-  - Tutorial
-  - R
-  - Mapas
+categories: [Docencia, Tutoriales, R, Mapas]
+tags: [Tutorial]
 image: "portada.png"
 description: "Qué son las isócronas, cómo generarlas en R con el paquete openrouteservice y visualizarlas sobre un mapa interactivo de leaflet. Incluye ejemplos con múltiples modos de transporte y varios puntos de la CDMX."
 ---

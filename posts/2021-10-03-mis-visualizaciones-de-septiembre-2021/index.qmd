@@ -2,8 +2,10 @@
 title: "Mis visualizaciones de Septiembre 2021"
 author: "Juvenal Campos"
 date: "2021-10-03"
-categories: [visualizaciones, dataviz]
-tags: [instagram, visualizations, september]
+categories: [Visualización]
+tags: [instagram, visualizations, september, visualizaciones, dataviz]
+description: "Colección de las visualizaciones de datos que publiqué en Instagram durante septiembre de 2021."
+image: "images/banner.png"
 ---
 
 ![](images/banner.png)

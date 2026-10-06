@@ -3,10 +3,8 @@ title: "Guía de instalación: R, RStudio y librerías esenciales"
 subtitle: "RI3002B.501 — Análisis y estrategias de política exterior"
 author: "Jorge Juvenal Campos Ferreira"
 date: "2026-04-20"
-categories:
-  - Docencia
-  - Tutorial
-  - R
+categories: [Docencia, Tutoriales, R]
+tags: [Tutorial]
 image: "señalando.png"
 description: "Guía paso a paso para instalar R y RStudio en macOS y Windows, y dejar listas las librerías que usaremos durante el curso."
 number-sections: true

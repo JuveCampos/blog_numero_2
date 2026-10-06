@@ -2,8 +2,10 @@
 title: "Mis visualizaciones de agosto 2021"
 author: "Juvenal Campos"  
 date: "2021-08-31"
-categories: []
+categories: [Visualización]
 tags: [dataviz, Instagram]
+description: "Colección de las visualizaciones de datos que publiqué en Instagram durante agosto de 2021."
+image: "images/Captura de Pantalla 2021-08-31 a la(s) 13.30.17.png"
 ---
 
 <style>

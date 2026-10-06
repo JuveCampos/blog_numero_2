@@ -4,6 +4,8 @@ author: "Juvenal Campos"
 date: "2020-12-04"
 categories: [Tutoriales, R]
 tags: [tidyr, pivot, manipulación de datos, R]
+description: "Tablas en formato ancho y largo, y cómo pasar de uno a otro en R con pivot_longer() y pivot_wider() de tidyr."
+image: "../../images/social-card.jpg"
 ---
 
 Las tablas consisten en una disposición de datos en un arreglo matricial de filas y columnas. Estas tablas pueden mostrar su información de distintas maneras, dependiendo de la información que se quiere mostrar, las unidades de análisis u observación que la componen, la temporalidad de la información que incluyen, el numero de variables que incorporan, etc. 

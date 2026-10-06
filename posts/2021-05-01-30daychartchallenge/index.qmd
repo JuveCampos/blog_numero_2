@@ -2,16 +2,10 @@
 title: "#30DayChartChallenge 2021. Mis Gráficas"
 author: "Jorge Juvenal Campos Ferreira"
 date: "2021-05-01"
-categories: 
-  - challenges
-  - 30daychartchallenge
-  - graficas
-  - dataviz
-tags:
-  - R
-  - ggplot2
-  - visualización
+categories: [Visualización, R]
+tags: [R, ggplot2, visualización, challenges, "30daychartchallenge", graficas, dataviz]
 image: "images/img_2.png"
+description: "Mis gráficas del #30DayChartChallenge 2021 reunidas en un solo sitio, con enlace al código para replicarlas."
 ---
 
 En esta entrada de blog pongo mis gráficas del #30DayChartChallenge en un solo sitio.

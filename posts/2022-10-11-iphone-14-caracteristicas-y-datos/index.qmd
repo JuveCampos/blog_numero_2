@@ -2,8 +2,10 @@
 title: "iPhone 14: presentación, características y datos"
 author: "Juvenal Campos"
 date: "2022-10-11"
-categories: [tecnologia, apple, iphone]
-tags: [iphone14, apple, technology, smartphone, analysis]
+categories: [Tecnología]
+tags: [iphone14, apple, technology, smartphone, analysis, tecnologia, iphone]
+description: "Características, precios y demanda del iPhone 14: un análisis con datos de su lanzamiento."
+image: "images/image1.png"
 ---
 
 ## Características, precios y demanda: analicemos los datos el lanzamiento del teléfono más esperado del 2022.

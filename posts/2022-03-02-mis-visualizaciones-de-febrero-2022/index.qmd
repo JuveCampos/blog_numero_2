@@ -2,8 +2,9 @@
 title: "Mis visualizaciones de Febrero, 2022 (y de meses anteriores)"
 author: "Juvenal Campos"
 date: "2022-03-02"
-categories: [visualizaciones, dataviz]
-tags: [instagram, visualizations, february]
+categories: [Visualización]
+tags: [instagram, visualizations, february, visualizaciones, dataviz]
+description: "Visualizaciones de datos que publiqué en Instagram en febrero de 2022, junto con las de noviembre de 2021 a enero de 2022."
 ---
 
 En esta entrada pongo las visualizaciones que hice durante febrero del presente año en mi página de Instagram. 

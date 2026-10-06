@@ -1473,8 +1473,11 @@ body.quarto-listing-page:not(.has-hero) .quarto-title .subtitle {
    CONTACT FORM
    ============================================================ */
 
-.contact-section {
-  background-color: var(--bg-primary);
+/* Contacto va sobre fondo alterno (.section-alt); los campos usan el
+   fondo principal para contrastar */
+.contact-section .form-group input,
+.contact-section .form-group textarea {
+  background: var(--bg-primary);
 }
 
 .contact-form {
@@ -1571,7 +1574,8 @@ body.quarto-listing-page:not(.has-hero) .quarto-title .subtitle {
 }
 
 /* ============================================================
-   CODE BLOCKS — Siempre fondo claro, inmune al modo oscuro
+   CODE BLOCKS — fondo claro en tema claro; la variante oscura
+   está al final de esta sección
    ============================================================ */
 
 code,
@@ -1657,6 +1661,63 @@ div.sourceCode {
 }
 .code-copy-button:hover {
   color: #1d1d1f !important;
+}
+
+/* ---- Bloques de código en modo oscuro ---- */
+[data-theme="dark"] pre,
+[data-theme="dark"] div.sourceCode {
+  background-color: #161618 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+[data-theme="dark"] pre,
+[data-theme="dark"] pre code,
+[data-theme="dark"] pre code:not(.sourceCode) {
+  color: #e6edf3 !important;
+}
+
+/* El tema de resaltado de Quarto fija un gris oscuro en los renglones;
+   aquí heredan el color claro del bloque */
+[data-theme="dark"] pre code.sourceCode > span,
+[data-theme="dark"] pre code span {
+  color: inherit;
+}
+
+[data-theme="dark"] pre code span.co,
+[data-theme="dark"] pre code span.an,
+[data-theme="dark"] pre code span.cv,
+[data-theme="dark"] pre code span.in,
+[data-theme="dark"] pre code span.wa,
+[data-theme="dark"] pre code span.do { color: #9198a1; }
+[data-theme="dark"] pre code span.kw,
+[data-theme="dark"] pre code span.cf,
+[data-theme="dark"] pre code span.im,
+[data-theme="dark"] pre code span.er,
+[data-theme="dark"] pre code span.al { color: #ff7b72; }
+[data-theme="dark"] pre code span.st,
+[data-theme="dark"] pre code span.ch,
+[data-theme="dark"] pre code span.vs,
+[data-theme="dark"] pre code span.sc,
+[data-theme="dark"] pre code span.ss { color: #a5d6ff; }
+[data-theme="dark"] pre code span.fu { color: #d2a8ff; }
+[data-theme="dark"] pre code span.dv,
+[data-theme="dark"] pre code span.fl,
+[data-theme="dark"] pre code span.bn,
+[data-theme="dark"] pre code span.cn { color: #79c0ff; }
+[data-theme="dark"] pre code span.at { color: #7ee787; }
+[data-theme="dark"] pre code span.va,
+[data-theme="dark"] pre code span.dt,
+[data-theme="dark"] pre code span.pp { color: #ffa657; }
+[data-theme="dark"] pre code span.op { color: #c9d1d9; }
+[data-theme="dark"] pre code span.bu,
+[data-theme="dark"] pre code span.ex,
+[data-theme="dark"] pre code span.re { color: #e6edf3; }
+
+[data-theme="dark"] .code-copy-button {
+  color: #9198a1 !important;
+}
+[data-theme="dark"] .code-copy-button:hover {
+  color: #ffffff !important;
 }
 
 /* ============================================================

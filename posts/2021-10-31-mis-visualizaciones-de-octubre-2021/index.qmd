@@ -2,8 +2,10 @@
 title: "Mis visualizaciones de Octubre 2021"
 author: "Juvenal Campos"
 date: "2021-10-31"
-categories: [visualizaciones, dataviz]
-tags: [instagram, visualizations, october]
+categories: [Visualización]
+tags: [instagram, visualizations, october, visualizaciones, dataviz]
+description: "Colección de las visualizaciones de datos que publiqué en Instagram durante octubre de 2021."
+image: "images/Captura de Pantalla 2021-10-31 a la(s) 21.09.18.png"
 ---
 
 A continuación, las visualizaciones que elaboré a lo largo del mes de Octubre del 2021 para mi cuenta de visualizaciones de Instagram: 

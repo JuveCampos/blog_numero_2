@@ -4,6 +4,7 @@ author: "Juvenal Campos"
 date: "2020-01-13"
 categories: [Tutoriales, Mapas, R]
 tags: [R, Leaflet, Mapas]
+description: "Introducción a la librería leaflet para hacer mapas interactivos en R, con un ejemplo paso a paso de un mapa de polígonos."
 ---
 
 La librería `leaflet` forma parte de la familia de librerías de los htmlwidgets, y su principal función es la de poder realizar mapas interactivos utilizando lenguaje R. Esta librería traduce nuestros comandos de R a JavaScript, creando una página web con elementos de información geográfica (como puntos, líneas o polígonos), fondos georreferenciados y funciones añadidas (como funciones de interacción con los elementos geográficos o aplicar zoom a zonas de interés). 

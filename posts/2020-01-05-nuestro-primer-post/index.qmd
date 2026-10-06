@@ -4,6 +4,7 @@ author: "Juvenal Campos"
 date: "2020-01-05"
 categories: [Blog]
 tags: [Blog]
+description: "El primer post del blog: cómo surgió la idea de escribirlo y el propósito de año nuevo que lo originó."
 ---
 
 ## Primer Post de la página. 

@@ -2,8 +2,10 @@
 title: "Tabulizer para tablas en pdf"
 author: "Juvenal Campos"  
 date: "2021-05-19"
-categories: [pdf, Tutoriales, graficas]
-tags: []
+categories: [Tutoriales, R]
+tags: [pdf, graficas]
+description: "Cómo extraer tablas de archivos PDF en R con tabulizer. Tutorial de archivo: la librería ya no está disponible en CRAN."
+image: "images/grafica.png"
 ---
 
 :::{.callout-warning}

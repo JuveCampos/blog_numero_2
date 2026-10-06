@@ -2,8 +2,9 @@
 title: "Mi post de blogdown"
 author: "Juvenal Campos"  
 date: "2021-07-18"
-categories: []
-tags: []
+categories: [Blog]
+description: "Contenido de la presentación que di en el LNPP-Tech 2020 sobre cómo crear un sitio personal con RMarkdown y blogdown."
+image: "images/img_4.png"
 ---
 
 <style>

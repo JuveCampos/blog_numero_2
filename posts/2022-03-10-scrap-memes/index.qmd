@@ -2,17 +2,10 @@
 title: "Scrap de Memes en R"
 author: "Jorge Juvenal Campos Ferreira"
 date: "2022-03-10"
-categories:
-  - R
-  - web scraping
-  - memes
-  - twitter
-tags:
-  - R
-  - rvest
-  - rtweet
-  - data mining
+categories: [Tutoriales, R]
+tags: [R, rvest, rtweet, data mining, web scraping, memes, twitter]
 image: "memes.gif"
+description: "Cómo hacer web scraping de memes de Twitter en R con las librerías rvest y rtweet."
 ---
 
 ## Introducción

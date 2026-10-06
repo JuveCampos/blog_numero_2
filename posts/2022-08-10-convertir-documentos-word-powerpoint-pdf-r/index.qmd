@@ -2,8 +2,10 @@
 title: "Convertir documentos de Word y Power Point a PDF en R"
 author: "Juvenal Campos"
 date: "2022-08-10"
-categories: [tutoriales, R]
+categories: [Tutoriales, R]
 tags: [pdf, word, powerpoint, automation, libreoffice]
+description: "Cómo convertir por lotes archivos de Word y PowerPoint a PDF desde R, con ayuda de LibreOffice."
+image: "images/Captura de Pantalla 2022-08-25 a la(s) 16.16.49.png"
 ---
 
 ## R cuenta con librerías capaces de ayudarnos a convertir archivos de Office a PDF, los cuales pueden ayudarnos cuando el _Guardar como..._ nos queda corto. 

@@ -3,9 +3,7 @@ title: "Gráfico interactivo: IA vs. Datos en RRII"
 subtitle: "RI3002B.501 — Análisis y estrategias de política exterior"
 author: "Jorge Juvenal Campos Ferreira"
 date: "2026-04-20"
-categories:
-  - Docencia
-  - Visualización
+categories: [Docencia, Visualización]
 description: "Visualización interactiva que compara la conversación alrededor de la IA frente al uso de datos cuantitativos en temas de Relaciones Internacionales."
 image: portada.png
 ---

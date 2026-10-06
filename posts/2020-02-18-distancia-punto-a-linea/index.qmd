@@ -2,8 +2,10 @@
 title: "Distancia Punto a Linea"
 author: "Juvenal Campos"
 date: "2020-02-18"
-categories: [Mapas, R, Tutoriales]
+categories: [Tutoriales, Mapas, R]
 tags: [sf, geoespacial, frontera, shiny, distancias]
+description: "Tutorial para calcular en R la distancia de un punto a la frontera norte de México con sf, que terminó convertido en una aplicación de shiny."
+image: "images/frontera.png"
 ---
 
 <style>

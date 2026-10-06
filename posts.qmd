@@ -12,6 +12,7 @@ listing:
   sort-ui: true
   filter-ui: true
   fields: [image, date, title, description, categories]
+  image-placeholder: images/social-card.jpg
   feed:
     title: "Blog de Jorge Juvenal Campos Ferreira"
     description: "Tutoriales, análisis y reflexiones sobre ciencia de datos"

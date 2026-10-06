@@ -2,8 +2,9 @@
 title: "Cortando Islas"
 author: "Juvenal Campos y Ami Sosa"
 date: "2020-07-26"
-categories: [Mapas]
+categories: [Tutoriales, Mapas, R]
 tags: [sf, geoespacial, islas, mapas, tutorial]
+description: "Tutorial para manejar territorios insulares al hacer mapas en R: por qué las islas pueden confundir a quien lee un mapa y cómo recortarlas."
 ---
 
 <style>

@@ -2,8 +2,10 @@
 title: "Generando un blog y más cosas técnicas"
 author: "Juvenal Campos"  
 date: "2021-08-01"
-categories: [blog, blogdown]
+categories: [Blog]
 tags: [Blog, blogdown]
+description: "Guías técnicas para trabajar con R y blogdown: elegir un tema de Hugo, preparar el contenido y armar el sitio."
+image: "images/img_4.png"
 ---
 
 <style>

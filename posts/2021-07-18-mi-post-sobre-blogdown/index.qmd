@@ -2,8 +2,9 @@
 title: "Mi post sobre blogdown"
 author: "Juvenal Campos"  
 date: "2021-07-18"
-categories: []
-tags: []
+categories: [Blog]
+description: "Generalidades, consejos y experiencia propia para crear y publicar un blog con la librería blogdown de R."
+image: "images/Captura de Pantalla 2021-07-18 a la(s) 23.33.01.png"
 ---
 
 <style>

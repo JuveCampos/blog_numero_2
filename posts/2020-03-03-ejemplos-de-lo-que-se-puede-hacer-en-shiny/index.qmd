@@ -2,8 +2,10 @@
 title: "Ejemplos de lo que se puede hacer en shiny"
 author: "Juvenal Campos"
 date: "2020-03-03"
-categories: [shiny]
+categories: [R, Visualización]
 tags: [shiny, aplicaciones web, R]
+description: "Qué es shiny y una colección de ejemplos de aplicaciones web interactivas hechas con R."
+image: "../../images/social-card.jpg"
 ---
 
 ```{r setup, include=FALSE}

@@ -12,6 +12,19 @@ listing:
     image-height: 200px
     categories: false
     fields: [image, date, title, description, categories]
+    image-placeholder: images/social-card.jpg
+  - id: tutoriales-recientes
+    contents: posts
+    include:
+      categories: "Tutoriales"
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    grid-columns: 3
+    image-height: 200px
+    categories: false
+    fields: [image, date, title, description, categories]
+    image-placeholder: images/social-card.jpg
 page-layout: full
 toc: false
 format:
@@ -272,11 +285,35 @@ format:
 ::::
 :::::
 
+<!-- ============================================
+     TUTORIALES (Quarto Listing filtrado por categoría)
+     ============================================ -->
+
+::::: {.section .tutorials-section #tutoriales}
+:::: {.section-container}
+
+```{=html}
+<h2 class="section-title">Tutoriales</h2>
+<p class="section-subtitle">Guías paso a paso de R, mapas y visualización de datos</p>
+```
+
+::: {#tutoriales-recientes}
+:::
+
+```{=html}
+<div class="blog-cta-wrapper">
+  <a href="posts.html#category=Tutoriales" class="btn-primary-outline">Ver todos los tutoriales →</a>
+</div>
+```
+
+::::
+:::::
+
 ```{=html}
 <!-- ============================================
      CONTACTO — Netlify Forms
      ============================================ -->
-<section id="contacto" class="section contact-section">
+<section id="contacto" class="section section-alt contact-section">
   <div class="section-container">
     <h2 class="section-title">Contacto</h2>
     <p class="section-subtitle">¿Tienes alguna pregunta o propuesta? Escríbeme</p>
