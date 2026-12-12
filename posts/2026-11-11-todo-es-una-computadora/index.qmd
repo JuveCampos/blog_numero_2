@@ -1,0 +1,18 @@
+---
+title: "Todo es una computadora"
+author: "Jorge Juvenal Campos Ferreira"
+date: "2026-11-11"
+categories:
+  - ATiempo.TV
+  - Periodismo de datos
+image: "portada.jpg"
+description: "¿Qué tiene que ver el refrigerador de un supermercado con una plataforma de criptomonedas? Ambos dependen de computadoras, pero en el pasillo de los congelados las consecuencias de un ciberataque se miden también en comida perdida."
+---
+
+![Todo es una computadora](portada.jpg)
+
+¿Qué tiene que ver el refrigerador de un supermercado con una plataforma de criptomonedas? Ambos dependen de computadoras, pero en el pasillo de los congelados las consecuencias de un ciberataque se miden también en comida perdida.
+
+---
+
+[**Continúa leyendo en ATiempo.TV →**](https://atiempo.tv/articulos-de-semanario/apuntes-de-datos-articulos-de-semanario/todo-es-una-computadora/){target="_blank" rel="noopener noreferrer"}

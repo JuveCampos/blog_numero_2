@@ -1,0 +1,18 @@
+---
+title: "La situación de la ciberseguridad en la era de la IA"
+author: "Jorge Juvenal Campos Ferreira"
+date: "2026-10-08"
+categories:
+  - ATiempo.TV
+  - Periodismo de datos
+image: "portada.jpg"
+description: "Una llamada que parece del banco o un mensaje con un enlace sospechoso pueden ser el comienzo de un fraude. ¿Qué cambia con la inteligencia artificial y cómo podemos proteger nuestros datos?"
+---
+
+![La situación de la ciberseguridad en la era de la IA](portada.jpg)
+
+Una llamada que parece del banco o un mensaje con un enlace sospechoso pueden ser el comienzo de un fraude. ¿Qué cambia con la inteligencia artificial y cómo podemos proteger nuestros datos?
+
+---
+
+[**Continúa leyendo en ATiempo.TV →**](https://atiempo.tv/articulos-de-semanario/apuntes-de-datos-articulos-de-semanario/el-aumento-de-ciberataques-en-mexico/){target="_blank" rel="noopener noreferrer"}

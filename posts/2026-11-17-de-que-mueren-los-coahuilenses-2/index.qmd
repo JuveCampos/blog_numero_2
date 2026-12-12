@@ -1,0 +1,18 @@
+---
+title: "¿De qué mueren los coahuilenses?"
+author: "Jorge Juvenal Campos Ferreira"
+date: "2026-11-17"
+categories:
+  - ATiempo.TV
+  - Periodismo de datos
+image: "portada.jpg"
+description: "Con las cifras definitivas del INEGI para 2025, vuelvo a la pregunta de cada año: ¿cuáles son las principales causas de muerte en Coahuila y cómo se comparan con las del país?"
+---
+
+![¿De qué mueren los coahuilenses?](portada.jpg)
+
+Con las cifras definitivas del INEGI para 2025, vuelvo a la pregunta de cada año: ¿cuáles son las principales causas de muerte en Coahuila y cómo se comparan con las del país?
+
+---
+
+[**Continúa leyendo en ATiempo.TV →**](https://atiempo.tv/articulos-de-semanario/apuntes-de-datos-articulos-de-semanario/de-que-mueren-los-coahuilenses-2/){target="_blank" rel="noopener noreferrer"}
