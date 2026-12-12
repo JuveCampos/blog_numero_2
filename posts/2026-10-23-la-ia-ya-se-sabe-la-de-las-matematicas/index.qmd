@@ -1,0 +1,18 @@
+---
+title: "La IA ya se sabe la de las matemáticas"
+author: "Jorge Juvenal Campos Ferreira"
+date: "2026-10-23"
+categories:
+  - ATiempo.TV
+  - Periodismo de datos
+image: "portada.jpg"
+description: "Las ecuaciones que describen cómo fluye el agua sirven de punto de partida para explorar qué papel les queda a los matemáticos cuando agentes de IA proponen demostraciones."
+---
+
+![La IA ya se sabe la de las matemáticas](portada.jpg)
+
+Las ecuaciones que describen cómo fluye el agua sirven de punto de partida para explorar qué papel les queda a los matemáticos cuando agentes de IA proponen demostraciones.
+
+---
+
+[**Continúa leyendo en ATiempo.TV →**](https://atiempo.tv/articulos-de-semanario/apuntes-de-datos-articulos-de-semanario/la-ia-ya-se-sabe-la-de-las-matematicas/){target="_blank" rel="noopener noreferrer"}
